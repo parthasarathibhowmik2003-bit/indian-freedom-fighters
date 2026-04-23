@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Freedom Fighters - Tribute</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff9933 0%, #ffffff 50%, #138808 100%);
+            padding: 60px 20px;
+            text-align: center;
+            color: #1a1a2e;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: #16213e;
+            border-radius: 15px;
+            border-left: 5px solid #ff9933;
+        }
+
+        .intro h2 {
+            color: #ff9933;
+            margin-bottom: 15px;
+            font-size: 2rem;
+        }
+
+        .fighters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .fighter-card {
+            background: #16213e;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #0f3460;
+        }
+
+        .fighter-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255, 153, 51, 0.2);
+        }
+
+        .fighter-image {
+            width: 100%;
+            height: 250px;
+            background: #0f3460;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #ff9933;
+        }
+
+        .fighter-content {
+            padding: 25px;
+        }
+
+        .fighter-content h3 {
+            color: #ff9933;
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .fighter-years {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .fighter-title {
+            color: #138808;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        .fighter-content p {
+            color: #ccc;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .fighter-quote {
+            border-left: 3px solid #138808;
+            padding-left: 15px;
+            font-style: italic;
+            color: #aaa;
+            margin-top: 15px;
+        }
+
+        .timeline {
+            margin-top: 60px;
+            padding: 40px;
+            background: #16213e;
+            border-radius: 15px;
+        }
+
+        .timeline h2 {
+            text-align: center;
+            color: #ff9933;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #0f3460;
+            border-radius: 10px;
+            border-left: 4px solid #138808;
+        }
+
+        .timeline-year {
+            min-width: 100px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ff9933;
+        }
+
+        .timeline-content {
+            flex: 1;
+        }
+
+        .timeline-content h4 {
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .timeline-content p {
+            color: #bbb;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #0f3460;
+            margin-top: 60px;
+            color: #888;
+        }
+
+        footer .flag-colors {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+
+        .flag-colors span {
+            width: 40px;
+            height: 5px;
+            border-radius: 2px;
+        }
+
+        .flag-colors .saffron { background: #ff9933; }
+        .flag-colors .white { background: #fff; }
+        .flag-colors .green { background: #138808; }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .fighters-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🇮🇳 Indian Freedom Fighters</h1>
+        <p>Honoring the Brave Souls Who Fought for India's Independence</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>The Struggle for Freedom</h2>
+            <p>India's journey to independence from British colonial rule was marked by the sacrifices of countless brave men and women. From non-violent resistance to armed revolution, these freedom fighters employed diverse strategies to liberate their motherland. Their courage, determination, and unwavering spirit continue to inspire generations.</p>
+        </div>
+
+        <div class="fighters-grid">
+            
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://blogcdn.aakash.ac.in/wordpress_media/2024/08/Mahatma-Gandhi.jpg">
+</div>
+                <div class="fighter-content">
+                    <h3>Mahatma Gandhi</h3>
+                    <div class="fighter-years">1869 – 1948</div>
+                    <div class="fighter-title">Father of the Nation</div>
+                    <p>The leader of the Indian independence movement against British rule. Gandhi pioneered the philosophy of non-violent resistance (Satyagraha), leading movements like the Salt March, Non-Cooperation Movement, and Quit India Movement.</p>
+                    <div class="fighter-quote">"Be the change that you wish to see in the world."</div>
+                </div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://d35xcwcl37xo08.cloudfront.net/current-affairs-wp-uploads/2025/04/nscb.webp" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+                <div class="fighter-content">
+                    <h3>Subhas Chandra Bose</h3>
+                    <div class="fighter-years">1897 – 1945</div>
+                    <div class="fighter-title">Netaji</div>
+                    <p>A charismatic nationalist leader who advocated for complete independence. He formed the Azad Hind Fauj (Indian National Army) and rallied support with his famous slogan "Give me blood, and I shall give you freedom!"</p>
+                    <div class="fighter-quote">"Freedom is not given, it is taken."</div>
+                </div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYM5clGe8MoSEgg6q6dsGfTWm42bsLVBNXeg&s" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+
+                <div class="fighter-content">
+                    <h3>Bhagat Singh</h3>
+                    <div class="fighter-years">1907 – 1931</div>
+                    <div class="fighter-title">Shaheed-e-Azam</div>
+                    <p>A revolutionary freedom fighter who became a symbol of resistance. At just 23, he was executed by the British for his role in the Lahore Conspiracy Case. His sacrifice ignited the spirit of revolution across India.</p>
+                    <div class="fighter-quote">"They may kill me, but they cannot kill my ideas."</div>
+                </div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://t3.ftcdn.net/jpg/15/89/19/16/360_F_1589191698_sbMu6TT0nqsvxjwVrAeQze7mh3npVizC.jpg" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+                <div class="fighter-content">
+                    <h3>Rani Lakshmibai</h3>
+                    <div class="fighter-years">1828 – 1858</div>
+                    <div class="fighter-title">The Queen of Jhansi</div>
+                    <p>The queen of the princely state of Jhansi, she was one of the leading figures of the Indian Rebellion of 1857. She fought fiercely against British forces and became a symbol of resistance to British rule.</p>
+                    <div class="fighter-quote">"I shall not surrender my Jhansi."</div>
+                </div>
+            </div>
+            
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhE7eOFC5m_ggshKzbxvzp1YtZRp3YtPutxxdBCP9H5AM3FasC36arHeSkg8CZfBsmll3EsPYnZr08KzFQpOPQJvgGTHKvF9IJX3jkcQ&s=10" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+                <div class="fighter-content">
+                    <h3>Sarojini Naidu</h3>
+                    <div class="fighter-years">1879 – 1949</div>
+                    <div class="fighter-title">The Nightingale of India</div>
+                    <p>A prominent poet and political activist, she was the first Indian woman to be president of the Indian National Congress. She actively participated in the Civil Disobedience Movement and was jailed multiple times.</p>
+                    <div class="fighter-quote">"We want deeper sincerity of motive, a greater courage in speech."</div>
+                </div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://i.pinimg.com/564x/c3/c0/4b/c3c04ba11b107aa125cb03ce3de755c5.jpg" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+                <div class="fighter-content">
+                    <h3>Chandrashekhar Azad</h3>
+                    <div class="fighter-years">1906 – 1931</div>
+                    <div class="fighter-title">The Immortal Revolutionary</div>
+                    <p>A fearless revolutionary who reorganized the Hindustan Socialist Republican Association. He vowed never to be captured alive by the British and fulfilled this promise in a famous shootout at Alfred Park, Allahabad.</p>
+                    <div class="fighter-quote">"Dushman ki goliyon ka hum samna karenge, Azad hi rahein hain, Azad hi rahenge!"</div>
+                </div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQygrbTxE358LJ_Eja-u30EiYJpWc-9vvf0Zw&s" alt="Mahatma Gandhi" style="width: 100%; height: 250px; object-fit: cover;">
+</div>
+                <div class="fighter-content">
+                    <h3>Mangal Pandey</h3>
+                    <div class="fighter-years">1827 – 1857</div>
+                    <div class="fighter-title">The First Martyr</div>
+                    <p>A sepoy in the British East India Company's army, his attack on British officers in 1857 is widely regarded as the opening event of the Indian Rebellion of 1857. He became a symbol of resistance against British oppression.</p>
+                    <div class="fighter-quote">"Maro firangi ko!" (Kill the foreigner!)</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="timeline">
+            <h2>Key Events in India's Freedom Struggle</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">1857</div>
+                <div class="timeline-content">
+                    <h4>First War of Independence</h4>
+                    <p>The Sepoy Mutiny begins, marking the first major uprising against British rule. Though unsuccessful, it led to the end of East India Company rule.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1885</div>
+                <div class="timeline-content">
+                    <h4>Indian National Congress Founded</h4>
+                    <p>The INC was established, becoming the principal organization leading the independence movement.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1919</div>
+                <div class="timeline-content">
+                    <h4>Jallianwala Bagh Massacre</h4>
+                    <p>British troops fired on unarmed civilians in Amritsar, killing hundreds and galvanizing the independence movement.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1930</div>
+                <div class="timeline-content">
+                    <h4>Salt March (Dandi March)</h4>
+                    <p>Gandhi led a 240-mile march to the sea to produce salt in defiance of British monopoly, sparking civil disobedience across India.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1942</div>
+                <div class="timeline-content">
+                    <h4>Quit India Movement</h4>
+                    <p>Gandhi launched the "Do or Die" movement, demanding immediate independence. It became the most widespread rebellion against British rule.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1947</div>
+                <div class="timeline-content">
+                    <h4>Independence Achieved</h4>
+                    <p>On August 15, 1947, India gained independence from British rule, ending nearly 200 years of colonial domination.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="flag-colors">
+            <span class="saffron"></span>
+            <span class="white"></span>
+            <span class="green"></span>
+        </div>
+        <p>🇮🇳 Jai Hind! Remembering the sacrifices of our freedom fighters 🇮🇳</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">Their courage lives on in every free Indian</p>
+    </footer>
+
+</body>
+</html>
